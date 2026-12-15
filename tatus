@@ -1,0 +1,85 @@
+[33mcommit f45ccd1f4ea83d5f6882480a3c02caf4080a5d03[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Tue Dec 15 22:50:52 2026 +0530
+
+    "Practiced background and border colour and fixed images to background etc.."
+
+[33mcommit 13ea9eb26e1401190d66a3093a9dfc98b37c5750[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Tue Dec 15 20:26:27 2026 +0530
+
+    Practiced background and border colour and fixed images to background etc..
+
+[33mcommit f1435ef5c9e36dd6b18a1f6fabfd2a4e17998b67[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Tue Dec 15 13:00:02 2026 +0530
+
+    Practiced colour types 1.colrn name , 2 .RGB , 3.hexa
+
+[33mcommit 972950d3ddde0eb1c9ae073f8e858a0936ea5f84[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Tue Dec 15 12:16:56 2026 +0530
+
+    Added Font family and Font size
+
+[33mcommit c58bf18c2fdad3950de7bd0a0a27ca8912c8462b[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Tue Dec 15 12:12:42 2026 +0530
+
+    Practiced Css Font types
+
+[33mcommit e46ee0a06cc2649c551ffd94a828832f0f8d5dce[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Tue Dec 15 10:31:39 2026 +0530
+
+    Practiced Css selectors
+
+[33mcommit 710a4c9bd1275b919a1bea7857d35e4d1140ad12[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Mon Dec 14 23:23:16 2026 +0530
+
+    no changes in index.html because If we want to apply any external css we have to link the css file and html file of the same folder , diffrent file from diffrent folder is not possible
+
+[33mcommit 511b661a7f9a61f1b7d159e822f394734a3031df[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Mon Dec 14 22:44:30 2026 +0530
+
+    Practiced Inline and internal css
+
+[33mcommit 619e6de40452db51c55617c391cbbebe066848f7[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Mon Dec 14 19:16:57 2026 +0530
+
+    changed background colour from black to purple
+
+[33mcommit 52ed23f9860aa603429d846bef451dc7e5de4d34[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Mon Dec 14 19:14:00 2026 +0530
+
+    Practiced Divs , span ,classes and ids
+
+[33mcommit b2c0f3970d882e80e136cb4c7dd8ec7348dac42d[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Mon Dec 14 12:07:42 2026 +0530
+
+    Practiced blockline and inline elements
+
+[33mcommit 1ce098393a33d10e849bffbd6c1372a37d8836dc[m
+Author: nagarajys <nagaraj.kondlur7@gmail.com>
+Date:   Mon Dec 14 00:11:32 2026 +0530
+
+    Practiced  index.html, Links and Images , Lists and Tabels , Forms and inputs
+
+[33mcommit 36d4fe0b657f1d95500636881f0abb3a15588aad[m
+Author: NAGARAJ .YS <nagaraj.kondlur@gmail.com>
+Date:   Wed Dec 2 23:35:20 2026 +0530
+
+    Enhance README with learning journey details
+    
+    Added detailed sections about learning goals, technology roadmap, and practical implementations.
+
+[33mcommit 5845dc26aa45f325573f9c362a8799a3a984889e[m
+Author: NAGARAJ .YS <nagaraj.kondlur@gmail.com>
+Date:   Wed Dec 2 23:31:34 2026 +0530
+
+    Initial commit
