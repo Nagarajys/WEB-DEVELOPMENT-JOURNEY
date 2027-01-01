@@ -40,3 +40,44 @@
 </body>
 
 </html>
+
+
+/* =========================================================
+CSS FLEXBOX NOTES (English + Kanglish)
+========================================================= */
+
+/* 1. #container (Parent Flex Box)
+EN: Controls how all child items inside are arranged.
+KN: ಒಳಗಿರುವ ಎಲ್ಲಾ items ಹೇಗೆ arrange ಆಗಬೇಕು ಅಂತ ಇದು control ಮಾಡುತ್ತೆ. */
+
+/* 2. display: flex;
+EN: Turns the container into a Flexbox layout.
+KN: ಈ div ಅನ್ನು Flexbox container ಆಗಿ convert ಮಾಡುತ್ತೆ. */
+
+/* 3. flex-direction: row;
+EN: Places items side-by-side horizontally (default). Use 'column' for vertical.
+KN: Items ಅನ್ನು ಪಕ್ಕ-ಪಕ್ಕದಲ್ಲಿ (horizontal) ಇಡುತ್ತೆ. Vertical ಬೇಕಂದ್ರೆ 'column' ಬಳಸಿ. */
+
+/* 4. flex-wrap: wrap;
+EN: Moves items to the next line if the screen gets too small.
+KN: Screen ಚಿಕ್ಕದಾದಾಗ items overflow ಆಗದೆ next line ಗೆ ಹೋಗುವಂತೆ ಮಾಡುತ್ತೆ. */
+
+/* 5. .item (Child Flex Items)
+EN: Styling and sizing for each individual box inside the container.
+KN: Container ಒಳಗಿರುವ ಪ್ರತಿಯೊಂದು box ನ style ಮತ್ತು size. */
+
+/* 6. flex: 1;
+EN: Gives equal width (1 share) to all items so they fill the row evenly.
+KN: ಎಲ್ಲಾ items ಗೂ equal width (1 ಭಾಗ) ಕೊಟ್ಟು row ತುಂಬುವಂತೆ ಮಾಡುತ್ತೆ. */
+
+/* 7. margin: 0.75rem;
+EN: Adds outer space around each box (always include a unit like 'rem' or 'px').
+KN: ಪ್ರತಿ box ಸುತ್ತಲೂ outer space ಕೊಡುತ್ತೆ ('rem' ಅಥವಾ 'px' unit ಹಾಕೋದು mandatory). */
+
+/* 8. .item:first-child { flex: 2; }
+EN: Targets only the first box and gives it double the width (2 shares) compared to others.
+KN: ಮೊದಲನೇ box ಗೆ ಮಾತ್ರ apply ಆಗುತ್ತೆ; ಉಳಿದ items ಗಿಂತ double width (2 ಭಾಗ) ಕೊಡುತ್ತೆ. */
+
+/* 9. HTML Tag Fix (<hm> -> <h3>)
+        EN: Replaced <hm> with <h3> because <hm> is not a valid HTML tag.
+                    KN: <hm> valid HTML tag ಅಲ್ಲ, ಅದಕ್ಕೆ heading ಗಾಗಿ <h3> ಬಳಸಬೇಕು. */
