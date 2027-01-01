@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Grid Basics</title>
+    <style>
+        .grid {
+            display: grid;
+            /*grid-templete-columns:200px , 200px , 200px*/
+            ;
+            /*grid-templete-columns:repeat(3 , auto)*/
+            ;
+            grid-template-columns: 1fr, 2fr, 3pr;
+            grid-gap: 1rem
+        }
+
+        .item {
+            padding: 3rem;
+            border-style: solid black 1px;
+            background-color: #f4f4f4;
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .main {
+            display: grid;
+            grid-template-columns: 3fr, 3fr;
+            grid-gap: 1.5rem
+        }
+    </style>
+</head>
+
+<body>
+    <div class="grid">
+        <div class="item">
+            <h3>ITEM-1</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-2</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-3</h3>
+            <div class="item">
+                <h3>ITEM-1</h3>
+            </div>
+            <div class="item">
+                <h3>ITEM-2</h3>
+            </div>
+            <div class="item">
+                <h3>ITEM-3</h3>
+            </div>
+            <main>
+                <section>
+                    <h2>WELCOME TO RAJ GROUP OF COMPANIES</h2>
+                    <p>
+                        1. position: static; (Default)
+                        - English: Normal page flow. top, left, right, bottom, z-index do NOT work.
+                        - Kanglish: Normal flow alli irutte. top, left, bottom, right work agalla.
+
+                        2. position: relative;
+                        - English: Moves relative to its own original spot. Leaves empty space behind.
+                        - Kanglish: Adara original jaagadinda move agutte, aadre adara old space haage khali irutte.
+
+                        3. position: absolute;
+                        - English: Removed from normal flow. Moves relative to the nearest positioned parent
+                        (relative/absolute/fixed).
+                    </p>
+
+                    <aside>
+                        <h2>Hello</h2>
+                        <p>- English: Removed from normal flow. Moves relative to the nearest positioned parent
+                            (relative/absolute/fixed).
+                            - Kanglish: Normal flow inda horage barutte. Nearest positioned parent (position: relative
+                            iro container) ge thakkanthe move agutte.</p>
+
+                    </aside>
+                </section>
+            </main>
+</body>
+
+</html>
