@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Flexbox basics</title>
+    <style>
+        #container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        .item {
+            background-color: antiquewhite;
+            border: 2px solid black;
+            /* Fixed: changed border-style to border */
+            padding: 1rem;
+            text-align: center;
+            flex: 1;
+            margin: 2px;
+            /* Fixed: added 'px' unit */
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <!-- Fixed: replaced invalid <hm> tags with <h3> -->
+        <div class="item">
+            <h3>ITEM-1</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-2</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-3</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-4</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-5</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-6</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-7</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-8</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-9</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-10</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-11</h3>
+        </div>
+        <div class="item">
+            <h3>ITEM-12</h3>
+        </div>
+    </div>
+</body>
+
+</html>
